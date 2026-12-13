@@ -1,58 +1,62 @@
 cv:
   name: Charles Harrison Brammell III
-  label: Computer Engineering Student
-  email: chb0055@auburn.edu
-  location: New Orleans, LA
+  label: M.S. Student in Electrical and Computer Engineering
+  email: charles.h.brammell@vanderbilt.edu
+  location: Nashville, TN
   image: ""
-  summary: I am a Computer Engineering student at Auburn University with hands-on experience in MRI reconstruction research, digital hardware design, and software analytics.
+  summary: I am a graduate researcher in the Vanderbilt University Institute of Imaging Science Low-Field MRI Lab, building low-cost, gradient-free MRI systems that span RF hardware, console firmware, and physics-informed reconstruction.
 
   social_networks:
     - network: LinkedIn
       username: charles-brammell
+    - network: GitHub
+      username: harrisoncbrammell
 
   sections:
     Education:
+      - institution: Vanderbilt University
+        location: Nashville, Tennessee
+        area: Electrical and Computer Engineering
+        studyType: Master of Science
+        start_date: 2026
+        end_date: 2028
+        highlights:
+          - Expected May 2028
+
       - institution: Auburn University
         location: Auburn, Alabama
         area: Computer Engineering
-        studyType: Bachelors of Science
+        studyType: Bachelor of Science
         start_date: 2022
         end_date: 2026
-        score: "GPA: 3.7"
+        score: "GPA: 3.77"
         highlights:
-          - Minor in Finance
+          - Magna Cum Laude, Minor in Finance
+          - "Coursework: Random Processes*, Image Processing*, Applied Statistics & Machine Learning*, Hardware Security*, Digital Signal Processing, System Theory, Random Signals and Systems, Digital System Design, Computer Architecture and Design, Embedded System Design Lab (*graduate-level)"
 
     Experience:
-      - company: Auburn Neuroimaging Research Center
-        position: Summer Undergraduate Research Fellow / Research Assistant
+      - company: Vanderbilt University Institute of Imaging Science, Low-Field MRI Lab
+        position: Graduate Researcher
+        location: Nashville, Tennessee
+        start_date: 2026-09
+        end_date: Present
+        highlights:
+          - Ported a 21.3 MHz benchtop MRI system off its legacy console onto MaRCoS, an open-source SDR-based RF transceiver built on a Red Pitaya FPGA SoC, as the platform for gradient-free, RF-encoded imaging.
+          - Troubleshot the legacy RF chain (preamplifier stages, T/R switching, synthesizer) through stage-by-stage isolation tests, and mapped the legacy receiver architecture to specify the replacement.
+          - Designing the new receive chain of low-noise amplifiers and low-pass filters to match the original ~90 dB of gain, plus a lower-cost replacement preamplifier validated in SPICE before PCB layout; built custom RF coils.
+          - "In progress: extending the console software for parallel transmit and modifying the FPGA firmware for time-synchronized motor control during acquisition, adding an RF-encoding axis."
+          - "In progress: developing acquisition and reconstruction software, including an implicit neural representation model targeting edge inference on an NVIDIA Jetson Thor."
+
+      - company: Auburn University Neuroimaging Research Center
+        position: Research Assistant
         location: Auburn, Alabama
         start_date: 2025
         end_date: Present
-        summary: I modified and optimized existing MRI reconstruction algorithms to accommodate muscle tissue, while preparing technical findings for professional research audiences.
         highlights:
-          - Modified and optimized MRI reconstruction algorithms for muscle tissue.
-          - Analyzed Diffusion Tensor Imaging and Extended Phase Graph methods to improve post-processing.
-          - Compared image correction methods and synthesized findings in a formal technical presentation.
-
-      - company: See No Fees Financial
-        position: Software Intern
-        location: New Orleans, Louisiana
-        start_date: 2023
-        end_date: 2023
-        highlights:
-          - Developed custom tooling for data analytics for internal teams and clients.
-          - Implemented data collection across internet properties for lead generation.
-          - Prepared instructional materials and trained sales staff on analytics interpretation.
-          - Researched custom card processing solutions for client-specific needs.
-
-      - company: D'Livery NOLA
-        position: Senior Delivery Agent
-        location: New Orleans, Louisiana
-        start_date: 2020
-        end_date: 2024
-        highlights:
-          - Ensured timely delivery of goods with special handling for temperature-controlled medications.
-          - Completed emergency routes outside scheduled hours with minimal notice.
+          - Reproduced SDR4MR (MAGMA, 2025) on a 7 T scanner, monitoring RF pulse sequences with a broadband pickup coil and a low-cost USB software-defined radio.
+          - Architected Python and MATLAB data engineering pipelines that take raw scanner data through automated quality control to statistical analysis across multi-subject datasets.
+          - Parallelized post-processing on the lab compute server, cutting compute time from multiple days to under two hours.
+          - First author on an ISMRM abstract (under review) and a manuscript in preparation; contributed signal-fitting methods merged into the open-source qMRLab toolbox.
 
       - company: IEEE Eta Kappa Nu Honor Society - Xi Chapter
         position: Vice President
@@ -60,49 +64,51 @@ cv:
         start_date: 2025-08
         end_date: 2026-05
         highlights:
-          - Led recruitment efforts for new members and increased chapter engagement.
-          - Planned, organized, and ran chapter meetings and related operations.
-          - Coordinated community outreach initiatives for K-12 and broader engineering engagement.
-          - Built and shared academic resources, including the test bank, for the wider Electrical and Computer Engineering student body.
-
-    Involvement:
-      - company: Sigma Nu - Beta Theta
-        position: Scholarship Committee Engineering Representative
-        location: Auburn, Alabama
-        start_date: 2023
-        end_date: Present
-        highlights:
-          - Organized and led group review sessions for underclassmen.
-          - Managed an engineering resource bank of notes, tests, and study guides.
+          - Led recruitment, ran chapter meetings, and coordinated K-12 outreach initiatives.
+          - Built and shared academic resources, including a test bank, for the wider Electrical and Computer Engineering student body.
 
     Projects:
-      - name: Interactive LLM Tokenizer Analysis Framework
-        summary: I designed a modular evaluation framework to benchmark BPE, WordPiece, and SentencePiece tokenizers.
+      - name: Self-Supervised Denoising of Low-Field RF Signals
+        summary: Python, PyTorch, DSP
         highlights:
-          - Built custom drivers to wrap tokenizers for scalable benchmarking.
-          - Developed a toolbox for implementing novel datasets, models, and evaluation metrics.
-          - Evaluated tokenizer bias impact on processing speed, memory, and compute costs.
+          - Reproducing Noise2Noise on ~20 hours of repeated noisy free-induction-decay recordings from the lab's 21.3 MHz system, training a denoiser that needs no clean ground truth to recover SNR.
         start_date: 2026
-        end_date: 2026
+        end_date: Present
 
-      - name: FPGA AES Encryption Accelerator
-        summary: I engineered a hardware-accelerated AES encryption module optimized for Nexys A7 FPGA deployment.
+      - name: FPGA Sensor Interface & AES Accelerator
+        summary: SystemVerilog, Vivado, Nexys A7, SPI/UART
         highlights:
-          - Designed the system architecture in Vivado and implemented UART/SPI interfaces.
-          - Built a robust serial communication interface bridging the FPGA with external data sources.
+          - Wrote an SPI driver streaming 12-bit accelerometer samples into FPGA logic, verified with its own testbench, and implemented AES encryption in FPGA fabric with UART/SPI interfaces to external devices.
         start_date: 2025
         end_date: 2025
 
+      - name: Safety-Critical Robotic Arm Controller
+        summary: C/C++, Raspberry Pi Pico, PIO State Machines
+        highlights:
+          - Team project that isolated time-critical motor drive on hardware PIO state machines so the arm stays safe if application software crashes; found timing bugs that only surfaced in hardware-in-the-loop testing.
+        start_date: 2025
+        end_date: 2026
+
     Skills:
-      - name: Technical Skills
+      - name: RF & Communications
+        level: Advanced
+        icon: fa-solid fa-tower-broadcast
+        keywords: "Software-Defined Radios, RF Front-End Integration, Receive Chain / LNA Design, RF Coils, RF Test & Integration"
+
+      - name: Signal Processing & ML
+        level: Advanced
+        icon: fa-solid fa-wave-square
+        keywords: "Digital Signal Processing, Filtering, Random Processes, ML Denoising (PyTorch)"
+
+      - name: FPGA & Embedded
+        level: Advanced
+        icon: fa-solid fa-microchip
+        keywords: "Xilinx Vivado, SystemVerilog, Red Pitaya (Zynq SoC), Embedded C/C++, SPI/UART, Real-Time Control"
+
+      - name: Software & Test Equipment
         level: Advanced
         icon: fa-solid fa-code
-        keywords: "Signal Processing, Digital Hardware Design, Embedded Systems, Experiment Design, Mathematics, System Integration, C/C++, System Verilog, Matlab, Python, Electrical Test Equipment, Java, SPICE, LaTeX"
-
-      - name: Interpersonal Skills
-        level: Strong
-        icon: fa-solid fa-people-arrows
-        keywords: "Leadership, Technical Communication, Creativity, Collaboration, Teamwork, Flexibility"
+        keywords: "Python (NumPy, SciPy, pandas), MATLAB, C/C++, Bash, Git, Linux, SPICE, KiCad, Spectrum Analyzers, Signal Generators, VNAs, Oscilloscopes, Logic Analyzers"
 
     Languages:
       - name: English
@@ -111,4 +117,4 @@ cv:
     Interests:
       - name: Engineering
         icon: fa-solid fa-tag
-        keywords: "MRI Research, Digital Hardware, Algorithm Design, Data Analytics, Robotics"
+        keywords: "Low-Field MRI, RF Hardware, Digital Hardware, Physics-Informed Reconstruction, Edge Compute"
