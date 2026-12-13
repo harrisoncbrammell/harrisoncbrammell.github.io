@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I started my M.S. in Electrical and Computer Engineering at Vanderbilt University this fall, and joined the Low-Field MRI Lab at the Vanderbilt University Institute of Imaging Science as a graduate researcher.
+I started my M.S. in Electrical and Computer Engineering at Vanderbilt University this fall.
