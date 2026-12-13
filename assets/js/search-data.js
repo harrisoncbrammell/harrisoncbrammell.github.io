@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "This is a description of the page. You can modify it in &#39;_pages/cv.md&#39;. You can also change or remove the top pdf download button.",
+          description: "Education, research experience, and skills.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -401,8 +401,8 @@ ninja.data = [{
             },},{id: "news-i-recently-displayed-my-mri-slicer-vr-game-at-auburn-e-day-teaching-all-ages-k-12-about-medical-imaging-and-sparking-interest-engineering-research-if-you-have-an-meta-quest-check-it-out",
           title: 'I recently displayed my MRI Slicer VR game at Auburn E-Day, teaching all...',
           description: "",
-          section: "News",},{id: "news-i-m-excited-to-share-that-i-ll-be-starting-my-m-s-in-electrical-and-computer-engineering-at-vanderbilt-university-this-fall",
-          title: 'I’m excited to share that I’ll be starting my M.S. in Electrical and...',
+          section: "News",},{id: "news-i-started-my-m-s-in-electrical-and-computer-engineering-at-vanderbilt-university-this-fall-and-joined-the-low-field-mri-lab-at-the-vanderbilt-university-institute-of-imaging-science-as-a-graduate-researcher",
+          title: 'I started my M.S. in Electrical and Computer Engineering at Vanderbilt University this...',
           description: "",
           section: "News",},{id: "projects-555friend-my-first-pcb",
           title: '555friend: My First PCB',
@@ -431,7 +431,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%63%68%62%30%30%35%35@%61%75%62%75%72%6E.%65%64%75", "_blank");
+          window.open("mailto:%63%68%61%72%6C%65%73.%68.%62%72%61%6D%6D%65%6C%6C@%76%61%6E%64%65%72%62%69%6C%74.%65%64%75", "_blank");
         },
       },{
         id: 'social-linkedin',
