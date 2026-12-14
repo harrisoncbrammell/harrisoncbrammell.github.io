@@ -5,7 +5,7 @@ permalink: /projects/
 description: the many ways I procrastinate.
 nav: true
 nav_order: 3
-display_categories: [hardware, mri]
+display_categories: [hardware, software, mri]
 horizontal: false
 ---
 
