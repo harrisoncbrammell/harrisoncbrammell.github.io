@@ -5,7 +5,6 @@ description: I designed a small 16-bit instruction set and built a single-cycle 
 importance: 2
 category: hardware
 github: https://github.com/harrisoncbrammell/HB-823-cpu
-giscus_comments: true
 ---
 
 HB-823 is a 16-bit processor I built in SystemVerilog in spring 2026. It has its own instruction set (13 instructions, 4-bit opcodes), a 16-register file, an ALU, a branch comparator, and 1K-word instruction and data memories. It executes one instruction per clock cycle. Every datapath module has its own testbench, and a top-level testbench loads an assembled program from a file and runs it end to end.

@@ -6,7 +6,6 @@ importance: 1
 category: hardware
 img: assets/img/555friend/pcb-render.png
 github: https://github.com/harrisoncbrammell/555friend
-giscus_comments: true
 ---
 
 I skipped analog circuits in undergrad. I was a CS student, I had electives to fill, and "Digital Logic" sounded more immediately useful than "learning how capacitors charge." Years later I keep bumping into the consequences of that decision, so this past summer I decided to start filling in the gaps.
