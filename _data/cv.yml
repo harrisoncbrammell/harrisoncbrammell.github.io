@@ -1,10 +1,8 @@
 cv:
   name: Charles Harrison Brammell III
-  label: M.S. Student in Electrical and Computer Engineering
+  headline: M.S. Student in Electrical and Computer Engineering
   email: charles.h.brammell@vanderbilt.edu
   location: Nashville, TN
-  image: ""
-  summary: I am a graduate researcher in the Vanderbilt University Institute of Imaging Science Low-Field MRI Lab, building low-cost, gradient-free MRI systems that span RF hardware, console firmware, and physics-informed reconstruction.
 
   social_networks:
     - network: LinkedIn
@@ -13,11 +11,13 @@ cv:
       username: harrisoncbrammell
 
   sections:
+    Summary:
+      - I am a graduate researcher in the Vanderbilt University Institute of Imaging Science Low-Field MRI Lab, building low-cost, gradient-free MRI systems that span RF hardware, console firmware, and physics-informed reconstruction.
     Education:
       - institution: Vanderbilt University
         location: Nashville, Tennessee
         area: Electrical and Computer Engineering
-        studyType: Master of Science
+        degree: Master of Science
         start_date: 2026
         end_date: 2028
         highlights:
@@ -26,12 +26,11 @@ cv:
       - institution: Auburn University
         location: Auburn, Alabama
         area: Computer Engineering
-        studyType: Bachelor of Science
+        degree: Bachelor of Science
         start_date: 2022
         end_date: 2026
-        score: "GPA: 3.77"
         highlights:
-          - Magna Cum Laude, Minor in Finance
+          - "GPA: 3.77, Magna Cum Laude, Minor in Finance"
           - "Coursework: Random Processes*, Image Processing*, Applied Statistics & Machine Learning*, Hardware Security*, Digital Signal Processing, System Theory, Random Signals and Systems, Digital System Design, Computer Architecture and Design, Embedded System Design Lab (*graduate-level)"
 
     Experience:
@@ -39,7 +38,7 @@ cv:
         position: Graduate Researcher
         location: Nashville, Tennessee
         start_date: 2026-09
-        end_date: Present
+        end_date: present
         highlights:
           - Ported a 21.3 MHz benchtop MRI system off its legacy console onto MaRCoS, an open-source SDR-based RF transceiver built on a Red Pitaya FPGA SoC, as the platform for gradient-free, RF-encoded imaging.
           - Troubleshot the legacy RF chain (preamplifier stages, T/R switching, synthesizer) through stage-by-stage isolation tests, and mapped the legacy receiver architecture to specify the replacement.
@@ -51,7 +50,7 @@ cv:
         position: Research Assistant
         location: Auburn, Alabama
         start_date: 2025
-        end_date: Present
+        end_date: present
         highlights:
           - Reproduced SDR4MR (MAGMA, 2025) on a 7 T scanner, monitoring RF pulse sequences with a broadband pickup coil and a low-cost USB software-defined radio.
           - Architected Python and MATLAB data engineering pipelines that take raw scanner data through automated quality control to statistical analysis across multi-subject datasets.
@@ -73,7 +72,7 @@ cv:
         highlights:
           - Reproducing Noise2Noise on ~20 hours of repeated noisy free-induction-decay recordings from the lab's 21.3 MHz system, training a denoiser that needs no clean ground truth to recover SNR.
         start_date: 2026
-        end_date: Present
+        end_date: present
 
       - name: FPGA Sensor Interface & AES Accelerator
         summary: SystemVerilog, Vivado, Nexys A7, SPI/UART
@@ -90,31 +89,15 @@ cv:
         end_date: 2026
 
     Skills:
-      - name: RF & Communications
-        level: Advanced
-        icon: fa-solid fa-tower-broadcast
-        keywords: "Software-Defined Radios, RF Front-End Integration, Receive Chain / LNA Design, RF Coils, RF Test & Integration"
-
-      - name: Signal Processing & ML
-        level: Advanced
-        icon: fa-solid fa-wave-square
-        keywords: "Digital Signal Processing, Filtering, Random Processes, ML Denoising (PyTorch)"
-
-      - name: FPGA & Embedded
-        level: Advanced
-        icon: fa-solid fa-microchip
-        keywords: "Xilinx Vivado, SystemVerilog, Red Pitaya (Zynq SoC), Embedded C/C++, SPI/UART, Real-Time Control"
-
-      - name: Software & Test Equipment
-        level: Advanced
-        icon: fa-solid fa-code
-        keywords: "Python (NumPy, SciPy, pandas), MATLAB, C/C++, Bash, Git, Linux, SPICE, KiCad, Spectrum Analyzers, Signal Generators, VNAs, Oscilloscopes, Logic Analyzers"
-
-    Languages:
-      - name: English
-        summary: "Fluent"
+      - label: RF & Communications
+        details: Software-Defined Radios, RF Front-End Integration, Receive Chain / LNA Design, RF Coils, RF Test & Integration
+      - label: Signal Processing & ML
+        details: Digital Signal Processing, Filtering, Random Processes, ML Denoising (PyTorch)
+      - label: FPGA & Embedded
+        details: Xilinx Vivado, SystemVerilog, Red Pitaya (Zynq SoC), Embedded C/C++, SPI/UART, Real-Time Control
+      - label: Software & Test Equipment
+        details: Python (NumPy, SciPy, pandas), MATLAB, C/C++, Bash, Git, Linux, SPICE, KiCad, Spectrum Analyzers, Signal Generators, VNAs, Oscilloscopes, Logic Analyzers
 
     Interests:
-      - name: Engineering
-        icon: fa-solid fa-tag
-        keywords: "Low-Field MRI, RF Hardware, Digital Hardware, Physics-Informed Reconstruction, Edge Compute"
+      - label: Engineering
+        details: Low-Field MRI, RF Hardware, Digital Hardware, Physics-Informed Reconstruction, Edge Compute
