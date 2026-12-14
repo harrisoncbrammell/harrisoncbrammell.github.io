@@ -4,6 +4,7 @@ title: "Bare-Metal Scoreboard: a microcontroller program with nothing underneath
 description: A sports scoreboard written entirely in ARM assembly for the STM32F4 Discovery board. It parses score strings, tallies a season record, and shows everything on four LEDs, with no HAL, no libraries and no operating system.
 importance: 5
 category: hardware
+img: assets/img/scoreboard/mode-diagram.svg
 github: https://github.com/harrisoncbrammell/bare-metal-score-board
 ---
 
@@ -48,6 +49,8 @@ In **Score Mode** it replays every game: the green LED blinks once per home poin
 The timing comes from a software delay, a loop that counts a register down from a constant chosen so a blink lasts about half a second. It is crude, because the delay depends on the clock speed and on exactly how the instructions are timed, and a hardware timer would be the right tool. But it is the simplest thing that works, and it shows why timers exist.
 
 One detail worth knowing: subroutines call other subroutines, and on ARM the return address lives in the link register. Call a subroutine from inside a subroutine without saving it, and the program returns to the wrong place. The code pushes and pops the link register around nested calls, with a comment on each.
+
+{% include figure.liquid loading="eager" path="assets/img/scoreboard/mode-diagram.svg" class="img-fluid rounded z-depth-1" caption="The program flow and the three register groups it touches." %}
 
 <!-- FIGURE NEEDED: photo or short video of the board showing the score blinks and the binary record display -->
 

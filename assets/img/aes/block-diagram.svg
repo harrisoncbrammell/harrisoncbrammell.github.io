@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="880" height="400" fill="#f8fafc"/>
+<rect x="10" y="10" width="860" height="380" rx="10" fill="none" stroke="#94a3b8" stroke-dasharray="6 4"/>
+<text x="26" y="36" font-weight="bold" fill="#334155">nexys.v (board top, fixed demo key)</text>
+<g stroke="#334155" stroke-width="1.5"><rect x="30" y="150" width="120" height="80" rx="6" fill="#fff"/><rect x="190" y="150" width="130" height="80" rx="6" fill="#e0f2fe"/><rect x="360" y="60" width="490" height="310" rx="8" fill="#f1f5f9"/>
+<rect x="380" y="105" width="130" height="64" rx="6" fill="#dcfce7"/><rect x="545" y="105" width="130" height="64" rx="6" fill="#dcfce7"/><rect x="710" y="105" width="120" height="64" rx="6" fill="#dcfce7"/>
+<rect x="380" y="205" width="130" height="64" rx="6" fill="#dcfce7"/><rect x="545" y="205" width="285" height="64" rx="6" fill="#fef9c3"/><rect x="380" y="298" width="450" height="52" rx="6" fill="#fee2e2"/></g>
+<g fill="#0f172a" text-anchor="middle">
+<text x="90" y="186" font-weight="bold">PC</text><text x="90" y="206" font-size="13">Python, PySerial</text>
+<text x="255" y="180" font-weight="bold">UART</text><text x="255" y="200" font-size="13">115200 baud, 8N1</text><text x="255" y="218" font-size="13">16 bytes each way</text>
+<text x="605" y="86" font-weight="bold">AES128_Encryptor</text>
+<text x="445" y="134" font-weight="bold">SubBytes</text><text x="445" y="154" font-size="13">16 S-boxes</text>
+<text x="610" y="134" font-weight="bold">ShiftRows</text><text x="610" y="154" font-size="13">wiring only</text>
+<text x="770" y="134" font-weight="bold">MixColumns</text><text x="770" y="154" font-size="13">skipped in round 10</text>
+<text x="445" y="234" font-weight="bold">AddRoundKey</text><text x="445" y="254" font-size="13">128-bit XOR</text>
+<text x="687" y="234" font-weight="bold">KeyExpand128</text><text x="687" y="254" font-size="13">next round key each cycle</text>
+<text x="605" y="320" font-size="13">FSM: IDLE, INIT_ADD (plaintext XOR K0),</text><text x="605" y="338" font-size="13">ROUND x9, FINAL_RD, DONE</text></g>
+<g stroke="#334155" stroke-width="1.8" fill="none" marker-end="url(#a)"><path d="M150 180H190"/><path d="M190 202H150"/><path d="M320 180H360"/><path d="M360 202H320"/><path d="M510 137H545"/><path d="M675 137H710"/><path d="M770 169V187H445V205"/><path d="M545 237H510"/></g>
+<text x="440" y="383" text-anchor="middle" fill="#475569" font-size="12">One round per clock cycle: about a dozen cycles from start to done.</text>
+</svg>

@@ -4,6 +4,7 @@ title: "Balance Beam: a tilt-controlled game in pure hardware"
 description: A reflex game for the Nexys FPGA board with no processor at all. An SPI driver reads the on-board accelerometer, and Verilog state machines handle the ball physics, the rounds, and the LED display.
 importance: 3
 category: hardware
+img: assets/img/balance-beam/block-diagram.svg
 github: https://github.com/harrisoncbrammell/balance-beam
 ---
 
@@ -74,7 +75,8 @@ A 15-second round is `1,500,000,000` clock cycles at 100 MHz. That is a 31-bit c
 The 7-segment display shares its segment lines across all digits, so you can only light one digit at a time. The trick is to cycle through the digits fast enough (hundreds of times a second) that your eye sees them all lit at once. The driver does this with a free-running counter whose top bits pick the active digit, splits the round number into tens and ones, and skips the tens digit when it would be a leading zero.
 
 <!-- FIGURE NEEDED: photo or short video of the board mid-game (the ball LED, the lit walls, the round number) -->
-<!-- FIGURE NEEDED: block diagram of the four modules and the SPI signals -->
+
+{% include figure.liquid loading="eager" path="assets/img/balance-beam/block-diagram.svg" class="img-fluid rounded z-depth-1" caption="How the four modules connect. Only the top level touches board pins." %}
 
 ---
 

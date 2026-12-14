@@ -4,6 +4,7 @@ title: "AES-128 in Verilog: encryption on an FPGA, checked against the standard"
 description: A hardware AES-128 encryptor for the Nexys A7, with a UART front end so a PC can send it 16 bytes and get ciphertext back. Verified from the S-box up with Python, testbenches and a live board test.
 importance: 4
 category: hardware
+img: assets/img/aes/block-diagram.svg
 github: https://github.com/harrisoncbrammell/aes-verilog
 ---
 
@@ -30,7 +31,7 @@ That structure maps cleanly onto hardware, and the repo mirrors it: one module p
 
 ## The design
 
-**Combinational building blocks, sequential control.** The round modules are purely combinational: give them a state and a round key and the result appears after the gate delays. A small state machine in `AES128_Encryptor` supplies one round per clock cycle: an initial key add, nine full rounds, then the final round, then a one-cycle `done` pulse. Per the repo's notes, a block takes about eleven cycles, which at 100 MHz is on the order of a tenth of a microsecond.
+**Combinational building blocks, sequential control.** The round modules are purely combinational: give them a state and a round key and the result appears after the gate delays. A small state machine in `AES128_Encryptor` supplies one round per clock cycle: an initial key add, nine full rounds, then the final round, then a one-cycle `done` pulse. Counting the states in the code, a block takes about a dozen cycles, which at 100 MHz is on the order of a tenth of a microsecond.
 
 **Doing one round per cycle** is a deliberate middle path. Unrolling all ten rounds into one giant combinational block would be faster, but the logic would be roughly ten times larger. Doing one bit or one byte at a time would be tiny, but slow. One round per cycle reuses a single round of hardware ten times.
 
@@ -53,7 +54,8 @@ Cryptographic hardware that is almost right is completely wrong, so the verifica
 
 The value of the layers is in finding where a bug is. If only the last check fails, you know the problem is in the glue. If the S-box check fails, you do not waste an evening staring at MixColumns.
 
-<!-- FIGURE NEEDED: block diagram of the encryptor (state register, RoundCore, FinalRoundCore, KeyExpand128, FSM) -->
+{% include figure.liquid loading="eager" path="assets/img/aes/block-diagram.svg" class="img-fluid rounded z-depth-1" caption="The encryptor and its UART front end. One AES round happens per clock cycle." %}
+
 <!-- FIGURE NEEDED: terminal screenshot or photo of the board test showing Expected / Received / Match: True -->
 
 ---
