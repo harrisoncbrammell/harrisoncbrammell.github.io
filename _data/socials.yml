@@ -1,7 +1,6 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
-cv_pdf: /assets/pdf/Charles_Brammell_Resume.pdf # path to your CV PDF file
 email: charles.h.brammell@vanderbilt.edu # your email address
 linkedin_username: charles-brammell
 github_username: harrisoncbrammell

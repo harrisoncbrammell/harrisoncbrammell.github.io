@@ -13,6 +13,12 @@
         <h6 class="title font-weight-bold">{{ entry.name }}</h6>
       {% endif %}
 
+      {% if entry.date %}
+        <p class="text-muted mb-1">
+          <em>{{ entry.date }}</em>
+        </p>
+      {% endif %}
+
       {% if entry.summary %}
         <p>{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
       {% endif %}

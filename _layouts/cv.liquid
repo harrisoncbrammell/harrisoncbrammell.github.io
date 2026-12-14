@@ -159,6 +159,25 @@ layout: default
               {% if section_title == 'Education' %}
                 {% assign entries = section_entries %}
                 {% include cv/education.liquid %}
+              {% elsif section_entries.first.bullet %}
+                <ul class="card-text font-weight-light list-group list-group-flush">
+                  {% for entry in section_entries %}
+                    <li class="list-group-item">{{ entry.bullet | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+                  {% endfor %}
+                </ul>
+              {% elsif section_entries.first.company %}
+                {% assign entries = section_entries %}
+                {% include cv/experience.liquid %}
+              {% elsif section_entries.first.name and section_entries.first.highlights %}
+                {% assign entries = section_entries %}
+                {% include cv/projects.liquid %}
+              {% elsif section_entries.first.label and section_entries.first.details %}
+                {% for entry in section_entries %}
+                  <div class="card-text font-weight-light py-1">
+                    <strong>{{ entry.label }}:</strong>
+                    {{ entry.details }}
+                  </div>
+                {% endfor %}
               {% elsif section_title == 'Awards' or section_title == 'Honors and Awards' %}
                 {% assign entries = section_entries %}
                 {% include cv/awards.liquid %}

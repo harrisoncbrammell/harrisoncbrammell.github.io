@@ -12,92 +12,250 @@ cv:
 
   sections:
     Summary:
-      - I am a graduate researcher in the Vanderbilt University Institute of Imaging Science Low-Field MRI Lab, building low-cost, gradient-free MRI systems that span RF hardware, console firmware, and physics-informed reconstruction.
+      - "I work on MR physics and hardware for low-field, low-cost MRI, and treat its core limitation, low SNR on inexpensive hardware, as a systems problem. I use computer architecture (FPGA-based consoles, real-time and edge reconstruction hardware) and machine learning (implicit neural representations, learned denoising) to recover what the physics gives up, with the goal of making quantitative MRI practical for clinical and psychiatric research."
+
     Education:
       - institution: Vanderbilt University
         location: Nashville, Tennessee
         area: Electrical and Computer Engineering
         degree: Master of Science
-        start_date: 2026
-        end_date: 2028
+        date: Expected May 2028
         highlights:
-          - Expected May 2028
+          - "Research: VUIIS Low-Field MRI Lab, advisor Dr. Jonathan Martin"
 
       - institution: Auburn University
         location: Auburn, Alabama
-        area: Computer Engineering
+        area: Computer Engineering, Minor in Finance
         degree: Bachelor of Science
-        start_date: 2022
-        end_date: 2026
+        date: August 2026
         highlights:
-          - "GPA: 3.77, Magna Cum Laude, Minor in Finance"
-          - "Coursework: Random Processes*, Image Processing*, Applied Statistics & Machine Learning*, Hardware Security*, Digital Signal Processing, System Theory, Random Signals and Systems, Digital System Design, Computer Architecture and Design, Embedded System Design Lab (*graduate-level)"
+          - "Magna Cum Laude – GPA: 3.77/4.00"
+          - "Research: Auburn University Neuroimaging Research Center, advisor Dr. Adil Bashir"
+
+    Relevant Coursework:
+      - label: Imaging and Neuroscience
+        details: Computational Methods in fMRI*, Computational Neuroscience*, Image Processing*
+      - label: Signals, Statistics, and Machine Learning
+        details: Random Processes*, Applied Statistics & Machine Learning*, Random Signals and Systems, Signals and Systems, Linear Algebra, Linear Differential Equations
+      - label: Computer Architecture and Hardware
+        details: Computer Architecture and Design, Hardware Security I*, Digital System Design, Computer Systems, Digital Logic Circuits, Embedded System Design Lab, Electric Circuit Analysis
+      - label: Software
+        details: Introduction to Algorithms, Operating Systems, Software Construction, Discrete Structures
+      - label: "*"
+        details: graduate-level course
 
     Experience:
-      - company: Vanderbilt University Institute of Imaging Science, Low-Field MRI Lab
-        position: Graduate Researcher
+      - company: Vanderbilt University Institute of Imaging Science – Low-Field MRI Lab
+        position: "Graduate Researcher, PI: Dr. Jonathan Martin"
         location: Nashville, Tennessee
-        start_date: 2026-09
-        end_date: present
+        date: September 2026 – Present
         highlights:
-          - Ported a 21.3 MHz benchtop MRI system off its legacy console onto MaRCoS, an open-source SDR-based RF transceiver built on a Red Pitaya FPGA SoC, as the platform for gradient-free, RF-encoded imaging.
-          - Troubleshot the legacy RF chain (preamplifier stages, T/R switching, synthesizer) through stage-by-stage isolation tests, and mapped the legacy receiver architecture to specify the replacement.
-          - Designing the new receive chain of low-noise amplifiers and low-pass filters to match the original ~90 dB of gain, plus a lower-cost replacement preamplifier validated in SPICE before PCB layout; built custom RF coils.
-          - "In progress: extending the console software for parallel transmit and modifying the FPGA firmware for time-synchronized motor control during acquisition, adding an RF-encoding axis."
-          - "In progress: developing acquisition and reconstruction software, including an implicit neural representation model targeting edge inference on an NVIDIA Jetson Thor."
+          - Developing console hardware, FPGA firmware, and reconstruction methods for low-cost, gradient-free MRI on the lab's benchtop and low-field systems.
+
+      - company: Vanderbilt University Medical Center – Department of Psychiatry
+        position: "Research Collaborator, PI: Dr. Heather Burrell Ward"
+        location: Nashville, Tennessee
+        date: October 2026 – Present
+        highlights:
+          - Analyzing fMRI network dynamics in a TMS study of patients with schizophrenia and healthy controls.
 
       - company: Auburn University Neuroimaging Research Center
-        position: Research Assistant
+        position: "Research Assistant (2025 – 2026); remote collaborator since September 2026, PI: Dr. Adil Bashir"
         location: Auburn, Alabama
-        start_date: 2025
-        end_date: present
+        date: Summer 2025 – Present
         highlights:
-          - Reproduced SDR4MR (MAGMA, 2025) on a 7 T scanner, monitoring RF pulse sequences with a broadband pickup coil and a low-cost USB software-defined radio.
-          - Architected Python and MATLAB data engineering pipelines that take raw scanner data through automated quality control to statistical analysis across multi-subject datasets.
-          - Parallelized post-processing on the lab compute server, cutting compute time from multiple days to under two hours.
-          - First author on an ISMRM abstract (under review) and a manuscript in preparation; contributed signal-fitting methods merged into the open-source qMRLab toolbox.
+          - Quantitative muscle MRI (DTI and multi-exponential T2 mapping) on 3 T and 7 T scanners; first author on an ISMRM abstract and a manuscript in preparation.
+          - Trained and supervised an undergraduate researcher during Summer 2026; second author on his SURE Symposium poster extending my T2 work.
 
-      - company: IEEE Eta Kappa Nu Honor Society - Xi Chapter
+      - company: Auburn University Neuroimaging Research Center – ECE Summer Research Fellowship
+        position: "Summer Undergraduate Research Experience Fellow, PI: Dr. Adil Bashir"
+        location: Auburn, Alabama
+        date: Summer 2025
+        highlights:
+          - Full-time summer research on quantitative T2 mapping in skeletal muscle.
+
+    Research Projects:
+      - name: Gradient-Free RF-Encoded Imaging on a 0.5 T Benchtop System
+        date: Fall 2026 – Present
+        highlights:
+          - "In progress: moving the lab's Oxford Instruments Maran DRX2 (21.3 MHz) off its legacy console onto the open-source MaRCoS console (Red Pitaya) and MaRGE interface, as a platform for RF-encoded imaging without gradient coils."
+          - "Planned work: extending MaRGE to drive parallel transmit for RF encoding, and modifying the MaRCoS FPGA firmware to control a motor that rotates the sample and coil during acquisition, adding a third RF-encoding axis for fully gradient-free imaging."
+          - "Current hardware work: designing a receive chain of low-noise amplifiers and low-pass filters to match the original console's ~90 dB of gain, characterizing the existing RF amplifiers and preamplifier, building RF coils, and designing a lower-cost replacement preamplifier."
+
+      - name: Edge INR Reconstruction for Low-Field MRI
+        date: Fall 2026 – Present
+        highlights:
+          - "In progress: developing an implicit neural representation (INR) model for low-field MR image reconstruction, targeting edge inference on an NVIDIA Thor GPU."
+          - Building the data acquisition and reconstruction software that will connect it to the lab's experimental low-field hardware.
+
+      - name: Self-Supervised Denoising for Low-Field MRI
+        date: Fall 2026 – Present
+        url: https://github.com/harrisoncbrammell/noise2noise
+        highlights:
+          - Reproducing Noise2Noise (Lehtinen et al., ICML 2018) on the lab's low-field system, training a denoiser on repeated noisy FID acquisitions from ~20 hours of overnight recordings so that no clean ground truth is needed.
+          - Using FIDs as training data, with the goal of extending the model to denoise data from all of the lab's pulse sequences.
+
+      - name: Muscle DTI After Resistance Exercise
+        date: Fall 2025 – Present
+        url: https://github.com/harrisoncbrammell/MuscleDTI_Toolbox
+        highlights:
+          - "First author on a 9-participant 3 T study showing that DTI detects acute biceps changes 2 days after a bout of bicep curls: mean diffusivity rose 10.4% in every participant (dz=1.77), a larger effect than T2 mapping (dz=1.14), and the two changes were correlated (r=0.85)."
+          - Heavily modified an open-source MATLAB muscle DTI toolbox for the study's processing (MP-PCA denoising, model-based motion and eddy-current correction, tensor fitting), with Dixon fat-fraction exclusion, arm segmentation in 3D Slicer, and paired tests, repeated-measures ANOVA, and Holm correction for statistics.
+          - Parallelized post-processing on the lab compute server, cutting compute time from multiple days to under two hours, and added automated QC checks that flag corrupted or anomalous data before analysis.
+
+      - name: Quantitative T2 Mapping in Muscle
+        date: Summer 2025
+        highlights:
+          - Wrapped three candidate T2 fitting methods in the open-source qMRLab toolbox and added analysis and interactive visualization so they could be compared in one environment; the contributions were merged into the main qMRLab release.
+          - Built MATLAB tools to visually compare artifact-correction approaches and identify where existing T2 mapping methods break down in muscle; presented the results as a poster at the SURE Symposium.
+
+      - name: Network Controllability of a TMS Target
+        date: Fall 2026 – Present
+        highlights:
+          - Analyzing how accelerated cTBS to a default mode network target changes whole-brain network dynamics, using pre/post-stimulation fMRI from patients with schizophrenia and healthy controls.
+          - Starting from scans preprocessed through a standard XNAT pipeline, built functional connectivity matrices, computed controllability metrics with network control theory, and statistically analyzed the results.
+
+      - name: Reproduction of SDR4MR RF Pulse Monitoring
+        date: Fall 2025
+        highlights:
+          - Reproduced SDR4MR (Kouakou et al., MAGMA, 2025) on Auburn's 7 T scanner, monitoring the scanner's RF pulse sequences with a broadband pickup coil and an inexpensive USB software-defined radio.
+
+    Computer Architecture and Embedded Systems Projects:
+      - name: "HB-823: Custom 16-Bit ISA and Single-Cycle CPU"
+        date: Spring 2026
+        url: https://github.com/harrisoncbrammell/HB-823-cpu
+        highlights:
+          - "Designed a 16-bit instruction set (4-bit opcodes; arithmetic/logic, load-immediate, load/store, four conditional branches, jump-and-link, halt) and implemented it as a single-cycle CPU: 16-register file, ALU, immediate generator, branch comparator, control unit, and 1K-word instruction and data memories."
+          - Wrote a testbench for every datapath module, several with seeded randomized stimulus, plus a top-level testbench that runs assembled programs end to end; a Makefile compiles and simulates any module with iverilog.
+
+      - name: FPGA AES Encryption Accelerator
+        date: Fall 2025
+        url: https://github.com/harrisoncbrammell/aes-verilog
+        highlights:
+          - Implemented AES encryption in hardware on a Nexys A7 FPGA, with UART and SPI interfaces for exchanging data with external devices.
+
+      - name: "Balance Beam: Tilt-Controlled FPGA Game"
+        date: Fall 2025
+        url: https://github.com/harrisoncbrammell/balance-beam
+        highlights:
+          - Wrote an SPI driver for the board's ADXL362 accelerometer that configures the sensor and streams 12-bit X/Y/Z data, verified with its own testbench.
+          - "Built the game logic in hardware: ball physics at 16,000 internal units mapped onto 16 LEDs, 15-second rounds with a target zone that shifts every 5 seconds, 25% sensitivity increase per round, and a multiplexed BCD round counter on the 7-segment display. Kept every module except the top level board-independent."
+
+      - name: Safety-Critical Robotic Arm for Explosive Atmospheres
+        date: Fall 2025 – Spring 2026
+        highlights:
+          - Team project. Communication and kinematics ran on the main cores while motor drive was isolated on PIO state machines, so the arm stays safe if the software crashes. Ran simulated kinematics tests and tracked down timing bugs that only appeared in hardware-in-the-loop testing.
+
+      - name: Closed-Loop Motor Speed Controller
+        date: Fall 2025
+        highlights:
+          - Built the MOSFET power stage, tachometer, and signal conditioning, and wrote STM32 firmware for a PID speed loop driving the motor via PWM; debugged with an oscilloscope and logic analyzer.
+
+      - name: 555friend Timer Demo Board
+        date: "2026"
+        url: https://github.com/harrisoncbrammell/555friend
+        highlights:
+          - Designed a multi-mode 555 timer teaching board in KiCad, from schematic through fabrication-ready layout.
+
+      - name: Bare-Metal Scoreboard
+        date: Fall 2023
+        url: https://github.com/harrisoncbrammell/bare-metal-score-board
+        highlights:
+          - "Wrote a sports scoreboard entirely in ARM assembly with no HAL: parses comma-separated ASCII score strings, computes win/loss/tie records, and uses a button-driven state machine to show scores and records on the board's LEDs through direct RCC and GPIO register access."
+
+    Software and Outreach Projects:
+      - name: MRI Anatomy Slicer VR
+        date: Spring 2026
+        url: https://github.com/harrisoncbrammell/slice_viewer_game
+        highlights:
+          - Paid outreach project for the Auburn Neuroimaging Research Center, built for the College of Engineering's E-Day to get K-12 students interested in engineering and medical research.
+          - "Standalone VR game: the player sees a real MRI slice and strikes a 3D patient model with a virtual sword at the matching cross-section. Strike points are mapped into each body region's local coordinates, normalized along its axis, and scored against the displayed slice, with the player's cut and the correct plane drawn for comparison."
+
+      - name: "TokenTeller: LLM Tokenizer Efficiency Analysis"
+        date: Spring 2026
+        url: https://github.com/harrisoncbrammell/tokenteller
+        highlights:
+          - Built an extensible Python package with pluggable drivers for datasets, tokenizers, and metrics, so a team can benchmark tokenizers on its own text and not rely on generic benchmarks.
+          - "Implemented nine metrics from the tokenization literature (fertility, compression ratio, OOV rate, normalized sequence length, fragmentation, estimated cost, and others) and compared GPT-2 BPE, LLaMA SentencePiece, T5, and BERT WordPiece on seeded samples from Wikipedia, Common Crawl, and OpenSubtitles. The best tokenizer depended on the data: WordPiece won 98% of Wikipedia records, while GPT-2 won 88% of OpenSubtitles."
+
+      - name: "Banksoft: Bank Teller System"
+        date: Spring 2025
+        highlights:
+          - Wrote a ~1,000-line command-line banking system from scratch with role-based login (admin and teller), client and account management, deposits and withdrawals, and file-based persistence.
+          - Hid password entry by switching the terminal out of echo mode with termios, set up a Makefile that builds production, debug, and show-password variants, and documented end-to-end test cases.
+
+    Journal Articles:
+      - bullet: '**C. H. Brammell**, D. Tiede, M. Roberts, A. Bashir, T. Gotla, R. J. Beyers. "Diffusion Tensor Imaging and T2 Mapping of Exercise-Induced Muscle Damage and the Repeated-Bout Effect in the Biceps Brachii." *Manuscript in preparation.*'
+
+    Conference Abstracts:
+      - bullet: '**C. H. Brammell**, D. Tiede, M. Roberts, A. Bashir, T. Gotla, R. J. Beyers. "Diffusion Tensor Imaging Detects Acute Exercise-Induced Muscle Changes in the Upper Arm." Submitted to *ISMRM & ISMRT Annual Meeting*, 2027. *Under review.*'
+
+    Posters:
+      - bullet: 'L. Delgado, **C. H. Brammell**, A. Bashir. "Quantitative T2 Mapping in Muscle Pre and Post Exercise." Summer Undergraduate Research Experience (SURE) Symposium, Auburn University, Auburn, AL, Summer 2026.'
+      - bullet: '**C. H. Brammell**, R. Dunn, F. Abate, P. Rimal. "TokenTeller: An Interactive LLM Tokenization Analyzer." Applied Statistics and Machine Learning Research Symposium, Tuskegee University, Tuskegee, AL, Spring 2026.'
+      - bullet: '**C. H. Brammell**, A. Bashir. "Correcting for Flip Angle Inhomogeneities in Quantitative MRI T2 Mapping." Summer Undergraduate Research Experience (SURE) Symposium, Auburn University, Auburn, AL, July 2025.'
+
+    Honors and Awards:
+      - bullet: Magna Cum Laude, Auburn University (2026)
+      - bullet: College of Engineering Scholarship, Auburn University (2025 – 2026)
+      - bullet: Dean's List, Auburn University (Fall 2022, Spring 2024, Fall 2024, Spring 2026)
+      - bullet: Summer Undergraduate Research Experience (SURE) Fellowship, Auburn University Department of ECE (2025)
+      - bullet: John Clopton Scholarship, Auburn University College of Engineering (2024 – 2025)
+      - bullet: IEEE Eta Kappa Nu (HKN) Honor Society, Xi Chapter – inducted junior year (2024 – 2025)
+      - bullet: Bo Davidson Endowed Scholarship, Auburn University College of Engineering (2023 – 2024)
+      - bullet: Academic Presidential Scholarship, Auburn University (four-year competitive merit award) (2022 – 2026)
+
+    Mentoring and Teaching:
+      - bullet: Research mentor to an undergraduate researcher, Auburn Neuroimaging Research Center (Summer 2026)
+      - bullet: Engineering review sessions for underclassmen, Sigma Nu Scholarship Committee (2023 – 2026)
+
+    Leadership and Service:
+      - company: IEEE Eta Kappa Nu Honor Society – Xi Chapter
         position: Vice President
         location: Auburn, Alabama
-        start_date: 2025-08
-        end_date: 2026-05
+        date: August 2025 – May 2026
         highlights:
-          - Led recruitment, ran chapter meetings, and coordinated K-12 outreach initiatives.
-          - Built and shared academic resources, including a test bank, for the wider Electrical and Computer Engineering student body.
+          - Ran joint events with other organizations, including K-12 outreach and professional seminars; represented the chapter to HKN nationals and secured award-based funding.
 
-    Projects:
-      - name: Self-Supervised Denoising of Low-Field RF Signals
-        summary: Python, PyTorch, DSP
+      - company: Sigma Nu – Beta Theta
+        position: Scholarship Committee Engineering Representative
+        location: Auburn, Alabama
+        date: Fall 2023 – May 2026
         highlights:
-          - Reproducing Noise2Noise on ~20 hours of repeated noisy free-induction-decay recordings from the lab's 21.3 MHz system, training a denoiser that needs no clean ground truth to recover SNR.
-        start_date: 2026
-        end_date: present
+          - Led review sessions for engineering underclassmen and managed the engineering resource bank.
 
-      - name: FPGA Sensor Interface & AES Accelerator
-        summary: SystemVerilog, Vivado, Nexys A7, SPI/UART
+      - company: K-12 Outreach – Auburn College of Engineering E-Day
+        position: Developer, MRI Anatomy Slicer VR
+        location: Auburn, Alabama
+        date: Spring 2026
         highlights:
-          - Wrote an SPI driver streaming 12-bit accelerometer samples into FPGA logic, verified with its own testbench, and implemented AES encryption in FPGA fabric with UART/SPI interfaces to external devices.
-        start_date: 2025
-        end_date: 2025
+          - Commissioned by the Auburn Neuroimaging Research Center to build a VR game that teaches K-12 students to connect MRI slices to anatomy (see Software and Outreach).
 
-      - name: Safety-Critical Robotic Arm Controller
-        summary: C/C++, Raspberry Pi Pico, PIO State Machines
+      - company: FIRST Tech Challenge Robotics Team
+        position: Co-founder
+        location: New Orleans, Louisiana
+        date: Spring 2022
         highlights:
-          - Team project that isolated time-critical motor drive on hardware PIO state machines so the arm stays safe if application software crashes; found timing bugs that only surfaced in hardware-in-the-loop testing.
-        start_date: 2025
-        end_date: 2026
+          - Helped found the team and led it to multiple awards in its first season; wrote the omni-wheel drive kinematics in Java and organized a community coastal cleanup with Sailors Against Litter.
 
-    Skills:
-      - label: RF & Communications
-        details: Software-Defined Radios, RF Front-End Integration, Receive Chain / LNA Design, RF Coils, RF Test & Integration
-      - label: Signal Processing & ML
-        details: Digital Signal Processing, Filtering, Random Processes, ML Denoising (PyTorch)
-      - label: FPGA & Embedded
-        details: Xilinx Vivado, SystemVerilog, Red Pitaya (Zynq SoC), Embedded C/C++, SPI/UART, Real-Time Control
-      - label: Software & Test Equipment
-        details: Python (NumPy, SciPy, pandas), MATLAB, C/C++, Bash, Git, Linux, SPICE, KiCad, Spectrum Analyzers, Signal Generators, VNAs, Oscilloscopes, Logic Analyzers
+    Technical Skills:
+      - label: MRI and Neuroimaging
+        details: MR physics, multi-echo T2 relaxometry, DTI, fMRI preprocessing, DECAES.jl, qMRLab, FSL, 3D Slicer, DICOM/NIfTI
+      - label: Computer Architecture and Digital Design
+        details: ISA and single-cycle CPU design, FPGA (Vivado), SystemVerilog, ARM Cortex-M, embedded C/C++, edge GPU (NVIDIA Jetson Thor)
+      - label: RF and Analog Hardware
+        details: RF coils, LNA/preamplifier design, SPICE, KiCad, Red Pitaya, MaRCoS/MaRGE
+      - label: Lab Equipment
+        details: Oscilloscope, VNA, spectrum analyzer, signal generator, logic analyzer, DMM, bench supplies
+      - label: Programming
+        details: Python (NumPy, SciPy, pandas, PyTorch), MATLAB, Julia, C/C++, C#, Java, Bash, Unity, LaTeX
+      - label: Computing
+        details: Linux, Git, XNAT
 
-    Interests:
-      - label: Engineering
-        details: Low-Field MRI, RF Hardware, Digital Hardware, Physics-Informed Reconstruction, Edge Compute
+    References:
+      - label: Dr. Adil Bashir
+        details: Associate Professor, Electrical and Computer Engineering, Auburn University
+      - label: Dr. Jonathan Martin
+        details: Research Assistant Professor, Vanderbilt University Institute of Imaging Science
+      - label: Dr. Charlotte Sappo
+        details: Research Assistant Professor, Vanderbilt University Institute of Imaging Science
