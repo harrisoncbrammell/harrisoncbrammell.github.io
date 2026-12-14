@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 410" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="820" height="410" fill="#f8fafc"/>
+<g stroke="#334155" stroke-width="1.5"><rect x="20" y="30" width="190" height="80" rx="6" fill="#e0f2fe"/><rect x="315" y="30" width="190" height="80" rx="6" fill="#dcfce7"/><rect x="610" y="30" width="190" height="80" rx="6" fill="#fef9c3"/>
+<rect x="470" y="170" width="160" height="80" rx="6" fill="#fff"/><rect x="650" y="170" width="150" height="80" rx="6" fill="#fff"/>
+<rect x="20" y="285" width="780" height="105" rx="6" fill="#fff"/></g>
+<g fill="#0f172a" text-anchor="middle">
+<text x="115" y="58" font-weight="bold">Parse (once)</text><text x="115" y="78" font-size="13">ASCII digits to numbers</text><text x="115" y="96" font-size="13">tally wins, losses, ties</text>
+<text x="410" y="58" font-weight="bold">Idle loop</text><text x="410" y="78" font-size="13">poll the button (PA0)</text>
+<text x="705" y="58" font-weight="bold">Mode, per press</text><text x="705" y="78" font-size="13">Idle, Score, Record,</text><text x="705" y="96" font-size="13">then back to Idle</text>
+<text x="550" y="198" font-weight="bold">Score Mode</text><text x="550" y="218" font-size="13">green = home points</text><text x="550" y="236" font-size="13">blue = away points</text>
+<text x="725" y="198" font-weight="bold">Record Mode</text><text x="725" y="218" font-size="13">W, L, T in binary</text><text x="725" y="236" font-size="13">home, then away</text></g>
+<g fill="#0f172a"><text x="38" y="312" font-weight="bold">Registers used (no HAL)</text>
+<text x="38" y="334" font-size="13">RCC 0x40023800: AHB1ENR bit 0 and bit 3 turn on the GPIOA and GPIOD clocks</text>
+<text x="38" y="354" font-size="13">GPIOD 0x40020C00: MODER sets PD12-15 as outputs, ODR drives the green, orange, red, blue LEDs</text>
+<text x="38" y="374" font-size="13">GPIOA 0x40020000: IDR bit 0 reads the blue user button</text></g>
+<g stroke="#334155" stroke-width="1.8" fill="none" marker-end="url(#a)"><path d="M210 70H315"/><path d="M505 70H610"/><path d="M660 110V140H550V170"/><path d="M750 110V140H725V170"/></g>
+<g fill="#334155" font-size="12"><text x="262" y="62" text-anchor="middle">then</text><text x="557" y="62" text-anchor="middle">press</text></g>
+</svg>

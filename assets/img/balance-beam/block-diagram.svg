@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" font-family="Arial, Helvetica, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="860" height="350" fill="#f8fafc"/>
+<rect x="10" y="10" width="840" height="330" rx="10" fill="none" stroke="#94a3b8" stroke-dasharray="6 4"/>
+<text x="26" y="36" font-weight="bold" fill="#334155">game_logic (top level, the only Nexys-specific file)</text>
+<g stroke="#334155" stroke-width="1.5"><rect x="120" y="90" width="200" height="70" rx="6" fill="#e0f2fe"/><rect x="120" y="230" width="200" height="70" rx="6" fill="#fff"/><rect x="440" y="90" width="190" height="70" rx="6" fill="#dcfce7"/><rect x="440" y="230" width="190" height="70" rx="6" fill="#fef9c3"/><rect x="700" y="90" width="130" height="70" rx="6" fill="#fff"/><rect x="700" y="230" width="130" height="70" rx="6" fill="#fff"/></g>
+<g fill="#0f172a" text-anchor="middle">
+<text x="220" y="120" font-weight="bold">adxl362_driver</text><text x="220" y="141" font-size="13">SPI master, 12-bit X/Y/Z</text>
+<text x="220" y="260" font-weight="bold">ADXL362 chip</text><text x="220" y="281" font-size="13">on the Nexys board</text>
+<text x="535" y="120" font-weight="bold">led_ball_ctrl</text><text x="535" y="141" font-size="13">ball physics + round logic</text>
+<text x="535" y="260" font-weight="bold">seven_seg_drive</text><text x="535" y="281" font-size="13">round number to 2 digits</text>
+<text x="765" y="120" font-weight="bold">16 LEDs</text><text x="765" y="141" font-size="13">ball + walls</text>
+<text x="765" y="260" font-weight="bold">7-segment</text><text x="765" y="281" font-size="13">round counter</text></g>
+<g stroke="#334155" stroke-width="1.8" fill="none" marker-end="url(#a)"><path d="M320 125H440"/><path d="M630 125H700"/><path d="M630 265H700"/><path d="M535 160V230"/><path d="M170 160V230"/><path d="M270 230V160"/></g>
+<g fill="#334155" font-size="12"><text x="330" y="116">accel_y[11:2]</text><text x="640" y="116">led[15:0]</text><text x="640" y="256">seg, an</text><text x="545" y="200">round_num</text>
+<text x="162" y="200" text-anchor="end">SCLK, MOSI, CS</text><text x="278" y="200">MISO</text></g>
+<text x="430" y="326" text-anchor="middle" fill="#475569" font-size="12">All modules run from the 100 MHz board clock. The Z and X axes are read but unused.</text>
+</svg>
