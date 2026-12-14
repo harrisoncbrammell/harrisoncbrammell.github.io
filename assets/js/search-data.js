@@ -64,6 +64,11 @@ ninja.data = [{
           description: "A sports scoreboard written entirely in ARM assembly for the STM32F4 Discovery board. It parses score strings, tallies a season record, and shows everything on four LEDs, with no HAL, no libraries and no operating system.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
+            },},{id: "projects-tokenteller-which-tokenizer-is-actually-the-most-efficient",
+          title: 'TokenTeller: which tokenizer is actually the most efficient?',
+          description: "A small Python package for comparing LLM tokenizers on your own text. I used it to show that the most compact tokenizer changes with the kind of text you feed it.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project/";
             },},{
         id: 'social-email',
         title: 'email',
