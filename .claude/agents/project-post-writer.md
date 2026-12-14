@@ -36,14 +36,14 @@ layout: page
 title: "Plain, specific title"
 description: One or two sentences with the outcome, not a label.
 importance: <int, lower = higher on grid; ask if unclear>
-category: work # work = research/engineering relevant to a job; fun = hobby
+category: hardware # hardware = FPGA, embedded, PCB, electrical; mri = all MRI work (see display_categories in _pages/projects.md)
 img: assets/img/<slug>/<thumbnail>.png # omit if no image
 github: https://github.com/harrisoncbrammell/<repo>
 giscus_comments: true
 ---
 ```
 
-Use `category: work` for anything that supports the job search (MRI, RF, FPGA, DSP, ML, embedded) and `fun` otherwise.
+Pick `hardware` (FPGA, embedded systems, PCB and electrical) or `mri` (anything MRI). If a project fits neither, ask Harrison, then add the new category to `display_categories` in `_pages/projects.md` and to AGENTS.md.
 
 Body structure (adapt, do not pad):
 

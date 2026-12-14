@@ -3,7 +3,7 @@ layout: page
 title: "555friend: My First PCB"
 description: An educational 555 timer breakout board that cycles through all four operating modes without rewiring anything — designed in KiCad as my very first PCB.
 importance: 1
-category: fun
+category: hardware
 img: assets/img/555friend/pcb-render.png
 github: https://github.com/harrisoncbrammell/555friend
 giscus_comments: true
