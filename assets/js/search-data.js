@@ -49,6 +49,21 @@ ninja.data = [{
           description: "I designed a small 16-bit instruction set and built a single-cycle CPU for it in SystemVerilog, with a testbench for every module and a program-level debugger that decodes each instruction as it runs.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
+            },},{id: "projects-balance-beam-a-tilt-controlled-game-in-pure-hardware",
+          title: 'Balance Beam: a tilt-controlled game in pure hardware',
+          description: "A reflex game for the Nexys FPGA board with no processor at all. An SPI driver reads the on-board accelerometer, and Verilog state machines handle the ball physics, the rounds, and the LED display.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_project/";
+            },},{id: "projects-aes-128-in-verilog-encryption-on-an-fpga-checked-against-the-standard",
+          title: 'AES-128 in Verilog: encryption on an FPGA, checked against the standard',
+          description: "A hardware AES-128 encryptor for the Nexys A7, with a UART front end so a PC can send it 16 bytes and get ciphertext back. Verified from the S-box up with Python, testbenches and a live board test.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_project/";
+            },},{id: "projects-bare-metal-scoreboard-a-microcontroller-program-with-nothing-underneath-it",
+          title: 'Bare-Metal Scoreboard: a microcontroller program with nothing underneath it',
+          description: "A sports scoreboard written entirely in ARM assembly for the STM32F4 Discovery board. It parses score strings, tallies a season record, and shows everything on four LEDs, with no HAL, no libraries and no operating system.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_project/";
             },},{
         id: 'social-email',
         title: 'email',
