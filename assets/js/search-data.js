@@ -44,6 +44,11 @@ ninja.data = [{
           description: "An educational 555 timer breakout board that cycles through all four operating modes without rewiring anything — designed in KiCad as my very first PCB.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
+            },},{id: "projects-hb-823-a-16-bit-cpu-from-the-instruction-set-up",
+          title: 'HB-823: a 16-bit CPU from the instruction set up',
+          description: "I designed a small 16-bit instruction set and built a single-cycle CPU for it in SystemVerilog, with a testbench for every module and a program-level debugger that decodes each instruction as it runs.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_project/";
             },},{
         id: 'social-email',
         title: 'email',
